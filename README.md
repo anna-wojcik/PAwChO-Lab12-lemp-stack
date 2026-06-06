@@ -79,10 +79,18 @@ Usługa `phpMyAdmin` została dołączona wyłącznie do sieci `back`. Jest to k
 
 ![alt text](image-2.png)
 
-## Sprawdzenie przypisania sieci do kontenerów z backendu:
+## Sprawdzenie przypisania sieci do kontenerów z backendu i frontendu:
 ```bash
-`docker network inspect lemp_stack_back | jq .[].Containers`
+`docker network inspect lab12_lemp_stack_back
 ```
+
+![alt text](image-4.png)
+![alt text](image-5.png)
+
+```bash
+`docker network inspect lab12_lemp_stack_front
+```
+![alt text](image-6.png)
 
 ## Testowanie aplikacji
 **Strona główna**: `http://localhost:4001`
